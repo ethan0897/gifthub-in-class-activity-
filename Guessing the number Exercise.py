@@ -21,4 +21,5 @@ else:
     else:
         print("Go higher.")
 
-    print("Sorry, you loose! The number is: " + str(randomNumber))
+    print("Sorry, you lose! The correct number is: " + str(randomNumber))
+# edit made above ^ fixes spelling error, "loose" -> "lose", changes wording slightly 
